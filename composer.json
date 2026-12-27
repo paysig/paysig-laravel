@@ -1,0 +1,35 @@
+{
+  "name": "paysig/laravel",
+  "description": "Laravel integration for PaySig hosted checkout and verified payment webhooks",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["paysig", "laravel", "payments", "checkout", "webhooks"],
+  "homepage": "https://paysig.io",
+  "authors": [{"name": "PaySig Technologies Ltd", "email": "support@paysig.io"}],
+  "support": {
+    "email": "support@paysig.io",
+    "docs": "https://docs.paysig.io/sdks#laravel",
+    "source": "https://github.com/paysig/paysig-laravel",
+    "issues": "https://github.com/paysig/paysig-laravel/issues"
+  },
+  "require": {
+    "php": "^8.2",
+    "paysig/server-sdk": "0.2.0-beta.1",
+    "illuminate/support": "^12.0 || ^13.0",
+    "illuminate/contracts": "^12.0 || ^13.0",
+    "illuminate/console": "^12.0 || ^13.0",
+    "illuminate/http": "^12.0 || ^13.0"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^10.0 || ^11.0",
+    "phpunit/phpunit": "^11.5 || ^12.0"
+  },
+  "autoload": {"psr-4": {"PaySig\\Laravel\\": "src/"}},
+  "autoload-dev": {"psr-4": {"PaySig\\Laravel\\Tests\\": "tests/"}},
+  "extra": {"laravel": {"providers": ["PaySig\\Laravel\\PaySigServiceProvider"]}},
+  "minimum-stability": "beta",
+  "prefer-stable": true,
+  "config": {"allow-plugins": false, "sort-packages": true},
+  "scripts": {"test": "phpunit"},
+  "archive": {"exclude": ["/tests", "/phpunit.xml", "/composer.lock", "/.gitignore"]}
+}
