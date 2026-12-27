@@ -1,5 +1,7 @@
 # PaySig for Laravel — 0.1.0-beta.1
 
+Publisher: **PaySig Technologies Ltd** · [Integration guide](https://docs.paysig.io/sdks#laravel) · [Support](mailto:support@paysig.io).
+
 Official Laravel integration maintained by **PaySig Technologies Ltd**. Targets Laravel 12 and 13, using the published `paysig/server-sdk` protocol implementation. MIT-licensed beta; the PaySig service requires an active, verified project and enabled payment methods. No wallet phrase or private key is used by this package.
 
 PHP 8.2+ for Laravel 12; PHP 8.3+ for Laravel 13. PHP JSON, cURL and the extensions required by your Laravel version must be available. This package runs only on your backend.
